@@ -1,0 +1,30 @@
+body{
+    height:100vh;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(38, 39, 38);
+}
+#container{
+       width:500px;
+       height:300px;
+display: flex;
+text-align: center;
+align-items: center;
+justify-content: center;
+flex-direction: column;       
+
+}
+#add{
+    
+    background-color: rgb(77, 161, 77);
+}
+#add:hover{
+    background-color: yellowgreen;
+}
+h1,h2{
+    color:rgb(255, 255, 255);
+}
+ul{
+    color:rgb(255, 255, 255);
+}

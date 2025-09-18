@@ -1,0 +1,60 @@
+body{
+    text-align: center;
+    padding: 20px;
+    background-color: aliceblue;
+
+}
+h1{
+    color:rgb(9, 0, 128);
+}
+section{
+    background: white;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 10px;
+    max-width: 400px;
+    box-shadow: 0 2px 5px black(0,0,0,1);
+}
+input,button{
+    padding: 10px;
+    margin: 5px;
+    font-size: 10px;
+
+}
+button{
+    background: rgb(0, 47, 255);
+    color: wheat;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+button :hover{
+    background-color: aliceblue;
+}
+wheather{
+    margin-top: 20px;
+    font-size: 5px;
+bottom: h;
+
+}
+:new
+
+body{
+    height: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#container{
+    width: 20px;      
+    height: 200px;
+    max-height: 100vh;
+    border: 5px solid black;
+    display: flex;
+
+
+}
+#add{
+
+}
